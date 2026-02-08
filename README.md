@@ -32,8 +32,8 @@ Hosting: AWS
 cd backend
 python manage.py runserver
 
-API URL:  
-http://127.0.0.1:8000/api/facts/
+Backend URL:  
+ http://13.63.62.210:8000/facts/
 
 ### Frontend
 
@@ -42,8 +42,7 @@ npm install
 npm start
 
 Frontend URL:  
-http://localhost:3000
-
+http://facts-frontend-sinan.s3-website.eu-north-1.amazonaws.com/
 ---
 
 ## What I Learned
